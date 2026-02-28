@@ -1,0 +1,5 @@
+ad, yas, il, plaka, hesap
+ali 34 istanbul$ 76 100
+veli 06 ankara$ 76 100
+kubra 76 igdir$ 19 100
+yusa 76 igdir$ 25 100
